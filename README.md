@@ -1,92 +1,57 @@
 <div align="center">
-  <h1>Hello! 👋 I'm Vanderson Andrade</h1>
-  <p><strong>Web Developer | Infrastructure & Data Center | Full Stack</strong></p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/vanderson-andrade-22v/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/vandersonandradedev)
+# Vanderson Andrade
+
+**Full-Stack Software Engineer · Backend & Multi-Tenant SaaS Architecture**
+
+TypeScript · React / Next.js · Node.js / NestJS · PostgreSQL · Redis · Docker
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-060d08?style=for-the-badge&logo=vercel&logoColor=c3f53c)](https://portifolio-vanderson.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vanderson-andrade-dev/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lindosovanderson@gmail.com)
 
 </div>
 
-<br/>
-
-### 👨‍💻 About Me
-
-* 🎓 Pursuing a **Bachelor's Degree in Web Development Technology** at UNOPAR
-* 📜 Technical Degree in **Systems Development** from IFMA
-* 💼 Professional experience in **Data Center Operations**, **Computer Networks**, and **Web Development**
-* 🚀 Focused on building modern, responsive, and high-performance applications using React, TypeScript, PHP/Laravel, Node.js, MySQL, and PWA technologies
-
 ---
 
-### 🛠️ Skills & Technologies
+## What I do
 
-#### 💻 Frontend & UI/UX
+- Design and ship **multi-tenant SaaS platforms** end to end: APIs, data model, background jobs, billing and UI.
+- Build **Node.js / NestJS / Express** backends with **PostgreSQL** (Prisma, Row Level Security) and **Redis / BullMQ** queues.
+- Integrate real-world services: **Stripe, Pix, WhatsApp (Evolution API)**, webhooks with signature validation, **AWS S3** presigned uploads.
+- Care about reliability: **2FA (TOTP)**, RBAC, audit trails, LGPD tooling, and tests with **Vitest** and **Playwright**.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,vite,cs" alt="Frontend" />
+## Flagship projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**torqueOS**](https://github.com/vandersonandradedev/torqueOS) | Multi-tenant ERP SaaS for automotive workshops: work orders, POS, inventory, finance, NF-e pipelines, Stripe billing, streaming GZIP backups | NestJS, Next.js, PostgreSQL, Redis (dual), BullMQ, Turborepo |
+| [**MesaGo**](https://github.com/vandersonandradedev/MesaGo) | Multi-tenant restaurant management SaaS with tenant isolation via Postgres RLS, Stripe and Pix payments, WhatsApp automation | React 19, Express 5, Neon PostgreSQL, Vitest |
+| [**analytic_pulse**](https://github.com/vandersonandradedev/analytic_pulse) · [live](https://analytic-pulse.vercel.app) | Uptime monitoring and observability platform with a real-user-monitoring SDK | TypeScript, Node.js, Next.js |
+| [**Retail-OS**](https://github.com/vandersonandradedev/Retail-OS) · [live](https://retailsyncbr.vercel.app) | Multi-tenant POS, inventory and sales SaaS | TypeScript, pnpm + Turborepo, Docker |
+| [**barberCRM**](https://github.com/vandersonandradedev/barberCRM) · [live](https://barber-painel.vercel.app) | CRM and scheduling for barbershops, with WhatsApp automation | TypeScript, React, Node.js, Docker |
+| [**fitflow**](https://github.com/vandersonandradedev/fitflow) · [live](https://fitflowgo.vercel.app) | Multi-tenant SaaS for personal trainers and workout tracking | Next.js, Prisma, NextAuth, AWS S3 |
+
+## Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,nestjs,express,php,laravel&perline=10" alt="Languages and frameworks" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma,redis,docker,git,github,linux,vercel,vitest,playwright&perline=11" alt="Data, tooling and testing" />
 </p>
 
-#### ⚙️ Backend & Databases
+## Background
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,python,mysql" alt="Backend" />
-</p>
+- **Freelance Full-Stack Developer** — Apr 2026 – present
+- **Data Center Operations & Financial Data Analysis**, PB Promoção de Vendas — Apr 2025 – Apr 2026
+- **Network Technician**, Creative Produtos — Mar 2025 – Apr 2025
+- **Tecnologia em Desenvolvimento Web**, Anhanguera — 2024 – 2026 (in progress)
+- **Técnico em Desenvolvimento de Sistemas**, IFMA — 2022 – 2023
 
-#### 🚀 Tools, Deployment & Environment
+📍 São Luís, MA — Brazil · 🗣️ Portuguese (native), English (technical reading)
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode,linux" alt="Tools & Deployment" />
-</p>
+## Open to work
 
-#### 🌐 Specialties & Infrastructure
-
-`Responsive Design (PWA)` • `REST APIs` • `UI/UX Design` • `Data Center Operations` • `Computer Networks` • `Data Analysis` • `SEO & Accessibility`
-
----
-
-### 📊 GitHub Statistics & Activity
-
-<div align="center">
-  <img 
-    src="https://github-readme-stats-vandersons-projects-24c6ec2d.vercel.app/api?username=vandersonandradedev&show_icons=true&theme=radical&include_all_commits=true&count_private=true&border_radius=10&custom_title=GitHub%20Stats" 
-    alt="Vanderson's GitHub Statistics" 
-    height="175" 
-  />
-
-  <br/><br/>
-
-  <img
-    src="https://github-readme-stats-vandersons-projects-24c6ec2d.vercel.app/api/top-langs/?username=vandersonandradedev&layout=compact&langs_count=6&theme=radical&border_radius=10"
-    alt="Most Used Languages"
-    height="175"
-  />
-
-  <br/><br/>
-
-  <!-- Contribution Graph -->
-  <h3>🟩 Contribution Graph</h3>
-  <img 
-    src="https://ghchart.rshah.org/40c463/vandersonandradedev" 
-    alt="Vanderson's GitHub Contribution Graph" 
-    width="100%" 
-  />
-</div>
-
-<br/>
-
----
-
-### 💼 Featured Experience
-
-* **Data Center Operations & Data Analysis** — *PB Promoção de Vendas* (Apr 2024 - Present)
-* **Web Developer** — *Personal Projects / IFMA* (Feb 2024 - Present)
-* **Network & Telecommunications Technician** — *Creative Produtos* (Mar 2024 - Apr 2024)
-
----
-
-<div align="center">
-  <h3>📫 Let's Connect</h3>
-  <a href="https://www.linkedin.com/in/vanderson-andrade-22v/" target="_blank">
-    <img src="https://img.shields.io/badge/-Vanderson%20Andrade-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/vanderson-andrade-22v/" />
-  </a>
-</div>
+Looking for **Full-Stack or Backend Engineer** roles (Node.js / TypeScript / Next.js) — remote, hybrid or on-site in Brazil.
+Reach me at [lindosovanderson@gmail.com](mailto:lindosovanderson@gmail.com) or via [LinkedIn](https://www.linkedin.com/in/vanderson-andrade-dev/).
